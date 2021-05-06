@@ -24,7 +24,7 @@
 |currentPassword|String|-    |
 |newPassword    |String|-    |
 
-## /api/activity
+## /api/activity/
 
 ### **POST** create.php
 
