@@ -1,3 +1,5 @@
+# ![Image](https://i.imgur.com/AlbPsuf.png)
+
 # API Documentation
 
 ## /api/account/
