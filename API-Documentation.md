@@ -2,6 +2,8 @@
 
 # API Documentation
 
+I'll try to keep the API documentation updated, but I cannot guarantee this as constantly updating it while the software is under development would take a lot of time.
+
 ## /api/account/
 
 ### **POST** login.php
