@@ -4,7 +4,23 @@
 
 I'll try to keep the API documentation updated, but I cannot guarantee this as constantly updating it while the software is under development would take a lot of time.
 
-## /api/account/
+## /api/accounts/
+
+### **POST** create.php
+
+|Parameter|Type  |Notes                                          |
+|---------|------|-----------------------------------------------|
+|username |String|The username of the admin creating the account.|
+|account  |String|The username to create an account for.         |
+|token    |String|-                                              |
+
+### **DELETE** delete.php
+
+|Parameter|Type  |Notes                                          |
+|---------|------|-----------------------------------------------|
+|username |String|The username of the admin deleting the account.|
+|account  |String|The username of the account to delete.         |
+|token    |String|-                                              |
 
 ### **POST** login.php
 
@@ -12,6 +28,7 @@ I'll try to keep the API documentation updated, but I cannot guarantee this as c
 |---------|------|--------------------------------------------------------------------|
 |token    |String|Only required if platform and password are empty.                   |
 |platform |String|Only required if token is empty. Must be "app", "desktop", or "web".|
+|username |String|Always required.                                                    |
 |password |String|Only required if token is empty.                                    |
 
 ### **GET** logout.php
@@ -20,6 +37,21 @@ I'll try to keep the API documentation updated, but I cannot guarantee this as c
 |---------|------|-----|
 |token    |String|-    |
 |platform |String|-    |
+|username |String|-    |
+
+### **GET** read-all.php
+
+|Parameter|Type  |Notes|
+|---------|------|-----|
+|username |String|-    |
+|token    |String|-    |
+
+### **GET** read.php
+
+|Parameter|Type  |Notes|
+|---------|------|-----|
+|username |String|-    |
+|token    |String|-    |
 
 ### **PUT** update.php
 
@@ -27,6 +59,7 @@ I'll try to keep the API documentation updated, but I cannot guarantee this as c
 |---------------|------|-----|
 |currentPassword|String|-    |
 |newPassword    |String|-    |
+|username       |String|-    |
 
 ## /api/activity/
 
