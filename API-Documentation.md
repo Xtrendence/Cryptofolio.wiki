@@ -6,6 +6,8 @@ I'll try to keep the API documentation updated, but I cannot guarantee this as c
 
 ## /api/accounts/
 
+The "platform" should always be passed as a GET query string in the URL like so: `login.php?platform=web`, and the rest of the data would be sent as JSON.
+
 ### **POST** create.php
 
 |Parameter|Type  |Notes                                          |
